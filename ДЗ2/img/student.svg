@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <title>Студент (рисунок)</title>
+  <circle cx="100" cy="100" r="100" fill="#e8eef9"/>
+  <circle cx="100" cy="80" r="38" fill="#f1c9a5"/>
+  <path d="M40 175 C45 130 155 130 160 175 Z" fill="#1f3f8f"/>
+  <polygon points="100,25 160,48 100,70 40,48" fill="#222"/>
+  <rect x="96" y="45" width="8" height="10" fill="#222"/>
+  <line x1="150" y1="50" x2="150" y2="80" stroke="#f7d154" stroke-width="4"/>
+  <circle cx="86" cy="80" r="4" fill="#333"/>
+  <circle cx="114" cy="80" r="4" fill="#333"/>
+  <path d="M85 97 Q100 108 115 97" stroke="#333" stroke-width="3" fill="none"/>
+</svg>

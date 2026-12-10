@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Форма обратной связи со студентом НИУ ВШЭ">
+  <meta name="author" content="Дмитрий Фролов">
+  <title>Обратная связь — Я студент ВШЭ</title>
+  <!-- Внешний файл стилей -->
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Стили внутри страницы -->
+  <style>
+    main {
+      display: block;
+      max-width: 800px;
+    }
+
+    output {
+      display: inline-block;
+      min-width: 36px;
+      padding: 2px 8px;
+      background-color: #1f3f8f;
+      color: #ffffff;
+      text-align: center;
+      border-radius: 6px;
+    }
+
+    .hint {
+      font-size: 14px;
+      color: #5b667a !important;
+    }
+  </style>
+</head>
+<body id="top">
+  <header>
+    <h1>Я — студент ВШЭ</h1>
+    <p>Обратная связь</p>
+    <nav>
+      <ul>
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="feedback.html" aria-current="page">Обратная связь</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Напишите мне</h2>
+      <p class="lead">Заполните форму: вопросы, предложения или просто <em>доброе слово</em>.</p>
+      <p class="hint" style="color: red;">Поля со звёздочкой <strong>*</strong> обязательны.</p>
+
+      <form action="#" method="get" oninput="ageOut.value = age.value">
+        <fieldset>
+          <legend>Контактные данные</legend>
+          <p>
+            <label for="name">Имя *</label><br>
+            <input type="text" id="name" name="name" placeholder="Иван Иванов" required>
+          </p>
+          <p>
+            <label for="email">Электронная почта *</label><br>
+            <input type="email" id="email" name="email" placeholder="ivan@edu.hse.ru" required>
+          </p>
+          <p>
+            <label for="phone">Телефон</label><br>
+            <input type="tel" id="phone" name="phone" placeholder="+7 900 000-00-00">
+          </p>
+          <p>
+            <label for="site">Ваш сайт</label><br>
+            <input type="url" id="site" name="site" placeholder="https://">
+          </p>
+        </fieldset>
+
+        <fieldset>
+          <legend>О вас</legend>
+          <p>
+            <label for="age">Возраст:</label>
+            <input type="range" id="age" name="age" min="16" max="70" value="20">
+            <output name="ageOut" for="age">20</output>
+          </p>
+          <p>
+            <label for="birth">Дата рождения</label><br>
+            <input type="date" id="birth" name="birth">
+          </p>
+          <p>
+            <label for="course">Курс</label><br>
+            <input type="number" id="course" name="course" min="1" max="6" value="1">
+          </p>
+          <p>Кто вы?</p>
+          <p>
+            <input type="radio" id="role-student" name="role" value="student" checked>
+            <label for="role-student">Студент</label>
+            <input type="radio" id="role-teacher" name="role" value="teacher">
+            <label for="role-teacher">Преподаватель</label>
+            <input type="radio" id="role-guest" name="role" value="guest">
+            <label for="role-guest">Гость</label>
+          </p>
+          <p>
+            <label for="faculty">Факультет</label><br>
+            <input list="faculties" id="faculty" name="faculty" placeholder="Начните вводить">
+            <datalist id="faculties">
+              <option value="Факультет компьютерных наук">
+              <option value="МИЭМ">
+              <option value="Факультет экономических наук">
+              <option value="Факультет права">
+            </datalist>
+          </p>
+        </fieldset>
+
+        <fieldset>
+          <legend>Сообщение</legend>
+          <p>
+            <label for="topic">Тема</label><br>
+            <select id="topic" name="topic">
+              <optgroup label="Учёба">
+                <option value="lessons">Занятия</option>
+                <option value="homework">Домашние задания</option>
+              </optgroup>
+              <optgroup label="Другое">
+                <option value="site">Этот сайт</option>
+                <option value="other">Другое</option>
+              </optgroup>
+            </select>
+          </p>
+          <p>
+            <label for="message">Текст сообщения *</label><br>
+            <textarea id="message" name="message" rows="6" cols="50" required></textarea>
+          </p>
+          <p>
+            <label for="color">Любимый цвет</label>
+            <input type="color" id="color" name="color" value="#1f3f8f">
+          </p>
+          <p>
+            <label for="file">Приложить файл</label>
+            <input type="file" id="file" name="file">
+          </p>
+          <p>
+            <input type="checkbox" id="news" name="news" value="yes">
+            <label for="news">Хочу получать новости</label><br>
+            <input type="checkbox" id="agree" name="agree" value="yes" required>
+            <label for="agree">Согласен на обработку данных *</label>
+          </p>
+        </fieldset>
+
+        <p style="display: flex; gap: 12px;">
+          <button type="submit">Отправить</button>
+          <button type="reset">Очистить</button>
+        </p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p><small>&copy; <time datetime="2026">2026</time> Фролов Дмитрий. Учебная страница для курса «Веб-программирование», НИУ ВШЭ.</small></p>
+    <p><a href="index.html">На главную</a></p>
+  </footer>
+
+  <a href="#top" class="to-top" title="Наверх">&uarr;</a>
+</body>
+</html>

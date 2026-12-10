@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Персональная страница студента НИУ ВШЭ">
+  <meta name="keywords" content="ВШЭ, МИЭМ, прикладная математика, студент">
+  <meta name="author" content="Дмитрий Фролов">
+  <base target="_self">
+  <link rel="icon" href="img/student.svg" type="image/svg+xml">
+  <title>Я — студент ВШЭ</title>
+  <!-- Внешний файл стилей: основная часть оформления -->
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Стили внутри страницы -->
+  <style>
+    #campus p:first-of-type {
+      color: #5b667a;
+      font-size: 15px;
+    }
+
+    .highlight {
+      font-weight: bold;
+      color: #e0452b;
+    }
+
+    aside h2 {
+      font-size: 22px;
+      margin-top: 0;
+    }
+
+    aside object,
+    aside embed,
+    aside svg {
+      display: block;
+      margin: 10px auto;
+    }
+  </style>
+</head>
+<body id="top">
+  <!-- Шапка сайта: основной заголовок и навигация -->
+  <header>
+    <h1>Я — студент ВШЭ</h1>
+    <p>Персональная страница студента НИУ ВШЭ</p>
+    <nav>
+      <ul>
+        <li><a href="index.html" aria-current="page">Главная</a></li>
+        <li><a href="feedback.html">Обратная связь</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Основное содержимое -->
+  <main>
+    <article>
+      <section id="about" class="card">
+        <span class="badge">МИЭМ</span>
+        <h2>Обо мне</h2>
+        <div class="about-row">
+          <figure>
+            <picture>
+              <img src="img/student.svg" alt="Рисунок: студент в академической шапочке" width="200" height="200">
+            </picture>
+            <figcaption>Студент программы «Прикладная математика»</figcaption>
+          </figure>
+          <div>
+            <p class="lead">
+              Меня зовут <b>Фролов Дмитрий</b>. Я учусь в <strong>Высшей школе экономики</strong>
+              на программе <em>«Прикладная математика»</em>, изучаю <mark>математические структуры и объекты</mark>.
+            </p>
+            <dl>
+              <dt>Университет</dt>
+              <dd>НИУ ВШЭ, МИЭМ</dd>
+              <dt>Программа</dt>
+              <dd><span class="highlight">Прикладная математика</span></dd>
+            </dl>
+          </div>
+        </div>
+      </section>
+
+      <section id="campus" class="card">
+        <h2>Мой университет</h2>
+        <p>Окна и дверь на рисунке кликабельные.</p>
+        <figure>
+          <img src="img/building.svg" alt="Рисунок учебного корпуса ВШЭ" width="600" height="360" usemap="#campus-map">
+          <map name="campus-map">
+            <area shape="rect" coords="115,135,275,230" href="#about" alt="Обо мне">
+            <area shape="rect" coords="280,240,320,300" href="feedback.html" alt="Обратная связь">
+          </map>
+          <figcaption>Учебный корпус (схематичный рисунок)</figcaption>
+        </figure>
+      </section>
+
+      <section id="subjects" class="card">
+        <h2>Дисциплины</h2>
+        <table>
+          <caption>Дисциплины 2 и 3 модулей</caption>
+          <colgroup>
+            <col span="1" style="width: 20%;">
+            <col span="2">
+          </colgroup>
+          <thead>
+            <tr>
+              <th>Модуль</th>
+              <th>Дисциплина</th>
+              <th>Форма контроля</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td rowspan="3">3 модуль</td>
+              <td>Введение в суперкомпьютерное моделирование</td>
+              <td>Экзамен</td>
+            </tr>
+            <tr>
+              <td>Подготовка и защита Project Proposal по теме ВКР</td>
+              <td>Экзамен</td>
+            </tr>
+            <tr>
+              <td style="font-weight: bold;">Веб-программирование</td>
+              <td>Экзамен</td>
+            </tr>
+            <tr>
+              <td rowspan="3">2 модуль</td>
+              <td>Численные методы</td>
+              <td>Экзамен</td>
+            </tr>
+            <tr>
+              <td>Теория управления</td>
+              <td>Экзамен</td>
+            </tr>
+            <tr>
+              <td>Вариационные методы в задачах современного математического моделирования</td>
+              <td>Экзамен</td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr>
+              <td colspan="2">Всего дисциплин</td>
+              <td><data value="6">6</data></td>
+            </tr>
+          </tfoot>
+        </table>
+      </section>
+
+      <section id="graph" class="card">
+        <h2>Немного математики</h2>
+        <p class="note">График функции <i>y</i> = sin <i>x</i> на отрезке [0; 2π].</p>
+        <canvas id="sin-canvas" width="400" height="200">Ваш браузер не поддерживает canvas.</canvas>
+        <noscript><p>Включите JavaScript, чтобы увидеть график.</p></noscript>
+      </section>
+
+      <section id="media" class="card">
+        <h2>Аудио и видео</h2>
+        <h3>Мелодия</h3>
+        <audio controls>
+          <source src="media/melody.mp3" type="audio/mpeg">
+          Ваш браузер не поддерживает аудио.
+        </audio>
+        <h3>Ролик о ВШЭ</h3>
+        <video controls width="480">
+          <source src="media/hse.mp4" type="video/mp4">
+          <track src="media/hse.vtt" kind="subtitles" srclang="ru" label="Русский" default>
+          Ваш браузер не поддерживает видео.
+        </video>
+      </section>
+    </article>
+
+    <aside>
+      <h2>Полезно знать</h2>
+      <dialog open>
+        <p>Страница сделана в рамках курса «Веб-программирование».</p>
+        <form method="dialog">
+          <button>Понятно</button>
+        </form>
+      </dialog>
+      <details>
+        <summary>Как поступить в ВШЭ?</summary>
+        <ol class="plan">
+          <li>Сдать ЕГЭ или пройти олимпиаду.</li>
+          <li>Подать документы на сайте университета.</li>
+          <li>Выбрать образовательную программу.</li>
+        </ol>
+      </details>
+      <hr>
+      <h3>Ссылки</h3>
+      <ul class="links">
+        <li><a href="https://www.hse.ru" target="_blank">Сайт НИУ ВШЭ</a></li>
+        <li><a href="https://miem.hse.ru" target="_blank">Сайт МИЭМ</a></li>
+      </ul>
+      <object data="img/student.svg" type="image/svg+xml" width="80" height="80">Рисунок студента</object>
+      <embed src="img/building.svg" type="image/svg+xml" width="120" height="72">
+      <svg width="60" height="60" viewBox="0 0 60 60" role="img" aria-label="Значок книги">
+        <rect x="8" y="10" width="44" height="40" rx="4" fill="#1f3f8f"/>
+        <line x1="30" y1="10" x2="30" y2="50" stroke="#ffffff" stroke-width="2"/>
+      </svg>
+    </aside>
+  </main>
+
+  <!-- Подвал -->
+  <footer>
+    <p><small>&copy; <time datetime="2026">2026</time> Фролов Дмитрий. Учебная страница для курса «Веб-программирование», НИУ ВШЭ.</small></p>
+    <p><a href="feedback.html">Написать мне</a></p>
+  </footer>
+
+  <a href="#top" class="to-top" title="Наверх">&uarr;</a>
+
+  <!-- График y = sin x на canvas -->
+  <script>
+    var canvas = document.getElementById("sin-canvas");
+    var ctx = canvas.getContext("2d");
+    var w = canvas.width, h = canvas.height;
+
+    // Оси
+    ctx.strokeStyle = "#999";
+    ctx.beginPath();
+    ctx.moveTo(0, h / 2); ctx.lineTo(w, h / 2);
+    ctx.moveTo(1, 0); ctx.lineTo(1, h);
+    ctx.stroke();
+
+    // Кривая
+    ctx.strokeStyle = "#1f3f8f";
+    ctx.lineWidth = 2;
+    ctx.beginPath();
+    for (var px = 0; px <= w; px++) {
+      var x = px / w * 2 * Math.PI;
+      var py = h / 2 - Math.sin(x) * (h / 2 - 10);
+      if (px === 0) { ctx.moveTo(px, py); } else { ctx.lineTo(px, py); }
+    }
+    ctx.stroke();
+  </script>
+</body>
+</html>
